@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">Parthi Gadher — AI and Data Science</title>
+<desc id="desc">Professional portfolio banner with a dark navy background and a teal neural network motif.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#101d35"/><stop offset="1" stop-color="#0b1324"/>
+  </linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#43d9bd"/><stop offset=".55" stop-color="#6888ff"/><stop offset="1" stop-color="#9c82fc"/>
+  </linearGradient>
+  <radialGradient id="glow"><stop stop-color="#4bdfcf" stop-opacity=".18"/><stop offset="1" stop-color="#4bdfcf" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#95adc8" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="1200" height="330" rx="20" fill="url(#bg)"/>
+<rect x="1" y="1" width="1198" height="328" rx="19" fill="url(#grid)" stroke="#2c405c"/>
+<rect x="0" y="0" width="1200" height="7" rx="3.5" fill="url(#edge)"/>
+<circle cx="1001" cy="174" r="214" fill="url(#glow)"/>
+<g fill="none" stroke="#6faec2" stroke-opacity=".19">
+ <circle cx="1000" cy="165" r="130"/><circle cx="1000" cy="165" r="95"/><circle cx="1000" cy="165" r="60"/>
+ <path d="M855 165H1145M1000 20V310M901 66L1099 264M901 264L1099 66" stroke-dasharray="4 7"/>
+</g>
+<g stroke="#58c9bd" stroke-width="2" stroke-opacity=".55" fill="none">
+ <path d="M1000 165L934 101L1000 47L1066 101L1000 165L1066 229L1000 283L934 229Z"/>
+ <path d="M934 101L870 165L934 229M1066 101L1130 165L1066 229"/>
+ <path d="M934 101L1066 101M934 229L1066 229M870 165L1130 165" stroke-opacity=".24"/>
+</g>
+<g fill="#102738" stroke="#50d6bd" stroke-width="2">
+ <circle cx="934" cy="101" r="10"/><circle cx="1066" cy="101" r="10"/><circle cx="934" cy="229" r="10"/><circle cx="1066" cy="229" r="10"/>
+ <circle cx="1000" cy="47" r="6"/><circle cx="1000" cy="283" r="6"/><circle cx="870" cy="165" r="6"/><circle cx="1130" cy="165" r="6"/>
+</g>
+<circle cx="1000" cy="165" r="25" fill="#183c48" stroke="#4be7cc" stroke-width="2"/>
+<circle cx="1000" cy="165" r="9" fill="#7ef9df"/>
+<g font-family="Arial, Helvetica, sans-serif">
+ <text x="64" y="65" font-size="17" letter-spacing="4.5" font-weight="700" fill="#74e3d0">ENGINEERING PORTFOLIO</text>
+ <text x="61" y="140" font-size="65" font-weight="700" fill="#f1f5ff" letter-spacing="-1.7">Parthi Gadher</text>
+ <text x="65" y="193" font-size="31" font-weight="600" fill="#b9d1ee">AI &amp; Data Science</text>
+ <path d="M65 218H765" stroke="#6888ff" stroke-opacity=".4"/>
+ <text x="65" y="255" font-size="20" fill="#b3c8da">Applied AI  ·  Intelligent systems  ·  Full-stack development</text>
+ <text x="65" y="288" font-family="monospace" font-size="15" fill="#74e3d0">MUMBAI, INDIA</text>
+</g>
+</svg>
